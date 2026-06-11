@@ -10,6 +10,27 @@ h1 {
     margin: 1rem;
 }
 
+a {
+    display: inline-block;
+    margin: 0 1rem 1rem;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 1rem;
+}
+
+th {
+    background-color: pink;
+}
+
+th,
+td {
+    border: solid 1px grey;
+    padding: .5rem;
+    text-align: left;
+}
+
 .cards {
     display: flex;
     align-items: center;

@@ -25,10 +25,10 @@ app.get('/', async (req, res) => {
     try {
         const resp = await axios.get(customObjects, { headers });
         const data = resp.data.results;
-        res.render('index', { title: 'Primarchs | Integrating With HubSpot I Practicum', data });
+        res.render('homepage', { title: 'Custom Object Table | Integrating With HubSpot I Practicum', data });
     } catch (error) {
         console.error(error);
-        res.render('index', { title: 'Primarchs | Integrating With HubSpot I Practicum', data: [] });
+        res.render('homepage', { title: 'Custom Object Table | Integrating With HubSpot I Practicum', data: [] });
     }
 });
 
