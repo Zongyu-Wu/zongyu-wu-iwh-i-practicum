@@ -1,0 +1,17 @@
+doctype html
+html
+    head
+        title= `${title}`
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Primarchs
+        a(href="/update-cobj") Add a Primarch
+        .cards
+            each primarch in data
+                .card
+                    h2.card__name #{primarch.properties.name}
+                    p Legion Number: #{primarch.properties.legion_number}
+                    p Legion Name: #{primarch.properties.legion_name}
+            else
+                p No Primarch records found.
